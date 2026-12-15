@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: GPL-3.0-only
- * CLMNT v1.0.4 ORGANICA (formerly STNG-1 v1.0 ORGANICA RC5) / Clarity / Afterglow / Aurora Score / Resonance / Continuum / Lumina / Aether / Luminous Atlas / Celestial Flow / Soulscapes / Nature Collection / Mastering / Cutoff Live 127 / Clock Lab - Particles / Atmospheres / Atelier UI / Harmony / Interface Refinement / Motif, original experimental FOMA firmware.
+ * CLMNT v1.0.5 ORGANICA (formerly STNG-1 v1.0 ORGANICA RC5) / Clarity / Afterglow / Aurora Score / Resonance / Continuum / Lumina / Aether / Luminous Atlas / Celestial Flow / Soulscapes / Nature Collection / Mastering / Cutoff Live 127 / Clock Lab - Particles / Atmospheres / Atelier UI / Harmony / Interface Refinement / Motif, original experimental FOMA firmware.
  * Integer DSP; no flash writes, no external MIDI clock. Test in emulator first.
  */
 #include "fm1.h"
@@ -5221,7 +5221,7 @@ static void draw_values(void){
     if(page==PG_GLOBAL){
         clear(UI_BG);status_header("GLO",UI_ACCENT);
         text(7,24,theme_names[theme],WHITE,FONT_EDITORIAL);
-        text(7,57,"CLMNT V1.0.4",UI_MUTE,FONT_SMALL);
+        text(7,57,"CLMNT V1.0.5",UI_MUTE,FONT_SMALL);
         {const uint16_t sw[]={UI_BG,UI_PANEL,UI_ACCENT,UI_CYAN,UI_PURPLE,WHITE};for(int j=0;j<6;j++){int x=8+j*38;ui_ring(x+17,105,16,UI_LINE);ui_disc(x+17,105,13,sw[j]);for(int z=0;z<4;z++)ui_aa_pixel(x+17-z,88,3,8);}}
         UIW(0,"THEME",theme_names[theme]);UIW(1,"KEY LIGHTS",light_names[lights]);
         UIN(2,"KEY OCTAVE",octave,"",-2,1);UIW(3,"ANIMATION",yn[ui_motion]);
@@ -5362,7 +5362,7 @@ static void atelier_boot_art(void){
     luminous_dot(120,87,8,8);ui_disc(120,87,3,WHITE);
     ui_center(0,148,240,"CLMNT",WHITE,FONT_EDITORIAL);
     ui_center(0,180,240,"ORGANICA",UI_MUTE,FONT_SMALL);
-    ui_center(0,222,240,"1.0.4",UI_ACCENT,FONT_SMALL);
+    ui_center(0,222,240,"1.0.5",UI_ACCENT,FONT_SMALL);
 }
 static void boot_draw(int progress){
     if(boot_progress<0)atelier_boot_art();

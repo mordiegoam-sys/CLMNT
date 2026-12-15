@@ -20,7 +20,7 @@ CLMNT is an experimental instrument built with FOMA on Felucca. It brings genera
 
 ## Status
 
-**1.0.4 — public beta.**
+**1.0.5 — public beta.**
 
 The developer built the firmware with FOMA locally and via GitHub Actions, and reported successful installation and operation on a physical FM-1, including switching between the development identity and the public identity `FM-1_360`. Host simulation and WebAssembly checks were also performed during development. Both known flash chip IDs are accepted by the inherited platform code; physical compatibility with every hardware revision is not established. Installation from official V15 and from a separate third-party firmware has not yet been documented here.
 
@@ -38,7 +38,7 @@ Open http://localhost:8000 to try the FOMA emulator. For the hardware package:
 ./fm1 build
 ```
 
-A successful 1.0.4 build produces `build/clmnt-1.0.4.fwsc`. See the [original FOMA documentation](FOMA-README.md) for toolchain and installation requirements. This is experimental firmware. Back up any important data before switching firmware. Use a reliable USB data cable and do not disconnect the device during installation.
+A successful 1.0.5 build produces `build/clmnt-1.0.5.fwsc`. See the [original FOMA documentation](FOMA-README.md) for toolchain and installation requirements. This is experimental firmware. Back up any important data before switching firmware. Use a reliable USB data cable and do not disconnect the device during installation.
 
 ## Development and distribution
 
