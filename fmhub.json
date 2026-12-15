@@ -2,12 +2,15 @@
   "displayname": "CLMNT",
   "author": "mordiegoam-sys",
   "what": "Generative synthesizer and performance instrument with 39 pages, 64 presets, evolving sequences, polyphonic harmony, wavetable synthesis, atmospheric drones and creative effects.",
-  "kinds": ["synth"],
-  "devices": ["m-vave-fm-1"],
+  "kinds": [
+    "synth"
+  ],
+  "devices": [
+    "m-vave-fm-1"
+  ],
   "play": "https://mordiegoam-sys.github.io/CLMNT/",
   "image": "docs/clmnt/card.png",
   "color": "#83B5A0",
-  "sounds": "own"
-}   "color": "#83B5A0",
   "sounds": "own",
   "verify": "hub-441ae2e8"
+}
