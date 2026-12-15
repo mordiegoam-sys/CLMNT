@@ -8,4 +8,6 @@
   "image": "docs/clmnt/card.png",
   "color": "#83B5A0",
   "sounds": "own"
-}
+}   "color": "#83B5A0",
+  "sounds": "own",
+  "verify": "hub-441ae2e8"
