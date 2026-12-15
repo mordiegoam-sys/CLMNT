@@ -1,7 +1,7 @@
 {
   "name": "CLMNT",
   "version": "1.0.4",
-  "identity": "FM-1_95",
+  "identity": "FM-1_36",
   "options": {
     "usb_audio": true,
     "trs_midi": true,
