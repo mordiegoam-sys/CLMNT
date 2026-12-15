@@ -1,0 +1,1 @@
+Los mapas de cobertura de los títulos se rasterizaron desde Lato Medium (Łukasz Dziedzic, familia Lato, SIL Open Font License 1.1), a resolución 4× y luego se redujeron al lienzo de 16×28 / 12×20. Solo se incluyen mapas de píxeles en main.c, no archivos de fuente. Referencia: https://www.latofonts.com/ . Los demás glifos conservan sus atribuciones originales en el código.
