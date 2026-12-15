@@ -1,0 +1,16 @@
+name: Signed firmware
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    uses: zvenson/fm1-build/.github/workflows/build.yml@v1
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      build: ./fm1 build
+      packages: build/*.fwsc
+      sdk: false
