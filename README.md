@@ -20,9 +20,9 @@ CLMNT is an experimental instrument built with FOMA on Felucca. It brings genera
 
 ## Status
 
-**1.0.4 — public beta candidate, not yet a public release.**
+**1.0.4 — public beta.**
 
-The developer successfully built the firmware with FOMA, installed it on an FM-1 running Felucca and reported that the initial physical checks passed. Host simulation and WebAssembly checks were also performed during development. Compatibility across hardware revisions, rollback and recovery validation, and a distinct public USB identity remain release requirements. The current development identity is `FM-1_950`; it is not exclusive to CLMNT.
+The developer built the firmware with FOMA locally and via GitHub Actions, and reported successful installation and operation on a physical FM-1, including switching between the development identity and the public identity `FM-1_360`. Host simulation and WebAssembly checks were also performed during development. Both known flash chip IDs are accepted by the inherited platform code; physical compatibility with every hardware revision is not established. Installation from official V15 and from a separate third-party firmware has not yet been documented here.
 
 ## Build and try locally
 
@@ -38,11 +38,19 @@ Open http://localhost:8000 to try the FOMA emulator. For the hardware package:
 ./fm1 build
 ```
 
-A successful 1.0.4 build produces `build/clmnt-1.0.4.fwsc`. See the [original FOMA documentation](FOMA-README.md) for toolchain and installation requirements. Until the release checks are complete, treat the package as experimental. Do not install an unverified build. Back up any important data before switching firmware.
+A successful 1.0.4 build produces `build/clmnt-1.0.4.fwsc`. See the [original FOMA documentation](FOMA-README.md) for toolchain and installation requirements. This is experimental firmware. Back up any important data before switching firmware. Use a reliable USB data cable and do not disconnect the device during installation.
 
 ## Development and distribution
 
-The repository retains the upstream FOMA build system and history. The public emulator, installer and verified hardware package are planned; no public download is announced yet.
+The repository retains the upstream FOMA build system and history.
+
+- [Try CLMNT in the browser / install](https://mordiegoam-sys.github.io/CLMNT/)
+- [Download the firmware from GitHub Releases](https://github.com/mordiegoam-sys/CLMNT/releases)
+- [Report an issue](https://github.com/mordiegoam-sys/CLMNT/issues)
+
+## Sound resources
+
+The CLMNT application contains synthesized preset parameter sets and additive wavetable data (ORGANIC and SPECTRAL), described in the source as generated offline. Noise and drone sounds are synthesized by the application. The application source does not identify imported recordings or commercial sample banks. The bundled source and resources retain their respective license notices; this description is not an independent audit of all upstream assets.
 
 ## License and credits
 
