@@ -6,5 +6,6 @@
   "devices": ["m-vave-fm-1"],
   "play": "https://mordiegoam-sys.github.io/CLMNT/",
   "image": "docs/clmnt/card.png",
-  "color": "#83B5A0"
+  "color": "#83B5A0",
+  "sounds": "own"
 }
