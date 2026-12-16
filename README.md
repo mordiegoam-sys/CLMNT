@@ -65,3 +65,9 @@ Built with [FOMA](https://github.com/konsumer/foma) by konsumer and contributors
 - [English User Guide](docs/manual/CLMNT_ORGANICA_1.0.5_Manual_EN.pdf)
 - [Manual de usuario en español](docs/manual/CLMNT_ORGANICA_1.0.5_Manual_ES.pdf)
 
+
+## Performance quick reference
+
+- [English Performance Guide](docs/manual/CLMNT_ORGANICA_1.0.5_Performance_EN.pdf)
+- [Guía rápida de performance en español](docs/manual/CLMNT_ORGANICA_1.0.5_Performance_ES.pdf)
+
