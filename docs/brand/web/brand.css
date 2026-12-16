@@ -1,0 +1,14 @@
+/* CLMNT brand tokens. Opt in; no global styling or hardware changes. */
+:root {
+  --clmnt-coal: #0B1114;
+  --clmnt-teal: #4FD6C7;
+  --clmnt-mist: #355B66;
+  --clmnt-amber: #FF9A54;
+  --clmnt-ivory: #E8E1D2;
+  --clmnt-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --clmnt-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.clmnt-brand { color: var(--clmnt-ivory); background: var(--clmnt-coal); font-family: var(--clmnt-font); }
+.clmnt-brand a { color: var(--clmnt-teal); }
+.clmnt-brand :focus-visible { outline: 2px solid var(--clmnt-amber); outline-offset: 3px; }
+.clmnt-brand img { max-width: 100%; height: auto; }
