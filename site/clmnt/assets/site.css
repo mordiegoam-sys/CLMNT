@@ -40,3 +40,15 @@
   .ui-panel{grid-template-columns:1fr}
   .hero-art{max-width:380px}
 }
+
+/* CLMNT MEDIA START */
+.trailer-panel{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:26px;align-items:center;background:#101a1e;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:20px}
+.trailer-video{background:#080d10;border:1px solid var(--line);border-radius:6px;overflow:hidden;aspect-ratio:16/9}
+.trailer-video video{display:block;width:100%;height:100%;object-fit:contain;background:#080d10}
+.trailer-copy{padding:8px 10px 8px 0}.trailer-copy p:not(.eyebrow){color:var(--muted);font-size:14px}.trailer-copy h3{font-size:25px;letter-spacing:-.03em}.trailer-copy .micro{margin-bottom:0}
+.sessions-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:32px 0 14px}.sessions-heading h3{margin:0}.sessions-heading span,.session-meta,.session-number{font:600 10px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.07em;color:var(--muted)}
+.sessions-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.session-card{min-width:0;display:flex;flex-direction:column;gap:10px;padding:20px;background:linear-gradient(145deg,#142328,#101a1e);border:1px solid var(--line);border-top:2px solid var(--mist);border-radius:7px}.session-card:nth-child(2n){border-top-color:var(--amber)}.session-card:nth-child(3n+1){border-top-color:var(--cyan)}.session-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.session-number{color:var(--cyan);font-size:16px}.session-meta{text-align:right}.session-card h3{font:700 18px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;margin:3px 0 0;letter-spacing:.03em}.session-card p{color:var(--muted);font-size:13px;margin:0 0 5px;flex:1}.session-card audio{display:block;width:100%;height:44px;min-width:0}.session-download{font-size:12px}.media-note{max-width:850px;line-height:1.6}
+@media(max-width:800px){.trailer-panel{grid-template-columns:1fr;gap:14px}.trailer-copy{padding:5px}.sessions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.sessions-grid{grid-template-columns:1fr}.sessions-heading{flex-wrap:wrap}.trailer-panel{padding:12px}}
+.trailer-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0}.trailer-actions a{font-size:12px}.youtube-load{cursor:pointer;font-family:inherit}.trailer-video iframe{width:100%;height:100%;border:0;display:block}.youtube-player[hidden],.trailer-video video[hidden]{display:none}.youtube-player{height:100%}
+/* CLMNT MEDIA END */
