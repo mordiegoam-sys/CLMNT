@@ -59,3 +59,9 @@ The CLMNT application source (`src/main.c`) carries a GPL-3.0-only SPDX identifi
 Built with [FOMA](https://github.com/konsumer/foma) by konsumer and contributors, on Felucca by Hügelton Instruments / Leo Kuroshita and contributors. See the [original FOMA documentation](FOMA-README.md) and [typography attribution](docs/clmnt/TIPOGRAFIA.md), as well as the upstream licensing files.
 
 *CLMNT is an independent experimental firmware project, not an official M-VAVE product.*
+
+## User manuals
+
+- [English User Guide](docs/manual/CLMNT_ORGANICA_1.0.5_Manual_EN.pdf)
+- [Manual de usuario en español](docs/manual/CLMNT_ORGANICA_1.0.5_Manual_ES.pdf)
+
